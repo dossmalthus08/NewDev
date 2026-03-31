@@ -1,0 +1,17 @@
+.DS_Store
+.vscode/
+.idea/
+
+# .NET build outputs
+**/bin/
+**/obj/
+**/.vs/
+
+# Node and frontend outputs
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local environment files
+*.local
+*.user
